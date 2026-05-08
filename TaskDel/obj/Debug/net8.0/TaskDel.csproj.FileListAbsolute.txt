@@ -1,0 +1,15 @@
+C:\Users\Pc\source\repos\TaskDel\TaskDel\bin\Debug\net8.0\TaskDel.exe
+C:\Users\Pc\source\repos\TaskDel\TaskDel\bin\Debug\net8.0\TaskDel.deps.json
+C:\Users\Pc\source\repos\TaskDel\TaskDel\bin\Debug\net8.0\TaskDel.runtimeconfig.json
+C:\Users\Pc\source\repos\TaskDel\TaskDel\bin\Debug\net8.0\TaskDel.dll
+C:\Users\Pc\source\repos\TaskDel\TaskDel\bin\Debug\net8.0\TaskDel.pdb
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\TaskDel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\TaskDel.AssemblyInfoInputs.cache
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\TaskDel.AssemblyInfo.cs
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\TaskDel.csproj.CoreCompileInputs.cache
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\TaskDel.sourcelink.json
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\TaskDel.dll
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\refint\TaskDel.dll
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\TaskDel.pdb
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\TaskDel.genruntimeconfig.cache
+C:\Users\Pc\source\repos\TaskDel\TaskDel\obj\Debug\net8.0\ref\TaskDel.dll
